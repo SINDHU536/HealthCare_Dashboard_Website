@@ -1,0 +1,19 @@
+.main-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.history-card {
+  background: white;
+  border-radius: 16px;
+  padding: 20px;
+}
+
+.diagnostic-card {
+  background: white;
+  border-radius: 16px;
+  padding: 20px;
+  height: 320px;
+}

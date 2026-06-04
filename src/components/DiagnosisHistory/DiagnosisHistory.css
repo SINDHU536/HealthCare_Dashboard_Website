@@ -1,0 +1,77 @@
+.diagnosis-history {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.vitals-cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+
+.vital-card {
+  padding: 20px;
+  border-radius: 16px;
+   min-height: 190px;
+}
+
+.respiratory {
+  background: #e0f3fa;
+}
+
+.temperature {
+  background: #ffe6ea;
+}
+
+.heart {
+  background: #ffe6f1;
+}
+
+.vital-card h4 {
+  font-size: 13px;
+  font-weight: 500;
+  margin-bottom: 12px;
+}
+
+.vital-card h2 {
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+
+.vital-card p {
+  font-size: 12px;
+}
+.icon-circle {
+  width: 90px;
+  height: 90px;
+
+  background: white;
+
+  border-radius: 50%;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  margin-bottom: 15px;
+}
+
+.icon-circle img {
+  width: 55px;
+  height: 55px;
+  object-fit: contain;
+}
+.diagnostic-list {
+  background: white;
+  border-radius: 16px;
+  padding: 20px;
+  overflow-y: auto;
+}
+.history-card {
+  
+   background: white;
+  border-radius: 16px;
+  padding: 20px;
+}

@@ -1,0 +1,71 @@
+.diagnostic-list {
+  background: white;
+  border-radius: 16px;
+  padding: 20px;
+   height: 320px;
+   
+}
+
+.diagnostic-list h2 {
+  font-size: 30px;
+  font-weight: 700;
+  color: #072635;
+  margin-bottom: 16px;
+  margin-bottom: 24px;
+}
+
+.table-container {
+  height: 220px;
+  overflow-y: auto;
+}
+
+.diagnostic-list table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+}
+
+.diagnostic-list th {
+  text-align: left;
+  background: #f6f7fb;
+  padding: 16px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #072635;
+}
+
+.diagnostic-list thead th:first-child {
+  border-top-left-radius: 12px;
+  border-bottom-left-radius: 12px;
+}
+
+.diagnostic-list thead th:last-child {
+  border-top-right-radius: 12px;
+  border-bottom-right-radius: 12px;
+}
+
+.diagnostic-list td {
+  padding: 18px 16px;
+  border-bottom: 1px solid #eaeaea;
+  font-size: 14px;
+  color: #072635;
+}
+
+.diagnostic-list tbody tr:last-child td {
+  border-bottom: none;
+}
+
+/* Scrollbar styling */
+
+.table-container::-webkit-scrollbar {
+  width: 6px;
+}
+
+.table-container::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.table-container::-webkit-scrollbar-thumb {
+  background: #8a8a8a;
+  border-radius: 20px;
+}
